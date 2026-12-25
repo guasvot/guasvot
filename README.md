@@ -1,14 +1,14 @@
-## Olá meu nome é Gustavo
+### Olá! Eu sou o Gustavo 👋
 
-Sou estudante de Ciência da Computação e almejo trabalhar com técnologia. Meu sonho é fazer me tornar um entusiasta de carreira.
+Sou estudante de **Ciência da Computação** e busco construir uma carreira sólida em tecnologia, sempre aprendendo e explorando novas ferramentas.
 
-Algumas técnologias que estou em contato atualmente:
-- Aplicações Web com ruby on rails [estágio]
-- C++ [projetos e interesse pessoal]
+#### 🛠️ Tecnologias que estou utilizando
+- **Aplicações Web com Ruby on Rails** *(estágio)*
+- **C++** *(projetos e interesse pessoal)*
 
-Meu Computador Pessoal:
-CPU  : Intel Ultra Core 5 245k
-MOBA : MSI PRO H810M-b
-RAM  : 16GB DDR5 5400Mhz
-CASE : TGT Shelter
-PSU  : Thermaltake Smart BX1 550w
+#### 🖥️ Meu Setup
+- **CPU:** Intel Core Ultra 5 245K
+- **MOBO:** MSI PRO H810M-B
+- **RAM:** 16GB DDR5 5400 MHz
+- **Case:** TGT Shelter
+- **PSU:** Thermaltake Smart BX1 550W
