@@ -1,16 +1,14 @@
-## Hi there 👋
+## Olá meu nome é Gustavo
 
-<!--
-**guasvot/guasvot** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sou estudante de Ciência da Computação e almejo trabalhar com técnologia. Meu sonho é fazer me tornar um entusiasta de carreira.
 
-Here are some ideas to get you started:
+Algumas técnologias que estou em contato atualmente:
+- Aplicações Web com ruby on rails [estágio]
+- C++ [projetos e interesse pessoal]
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Meu Computador Pessoal:
+CPU  : Intel Ultra Core 5 245k
+MOBA : MSI PRO H810M-b
+RAM  : 16GB DDR5 5400Mhz
+CASE : TGT Shelter
+PSU  : Thermaltake Smart BX1 550w
